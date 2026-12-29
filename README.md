@@ -106,13 +106,3 @@ streamlit run app.py
 
 The application will open in your default web browser.
 
-## Application Preview
-
-Screenshots of the application will be added here.
-
-## Future Improvements
-
-- Update existing student records.
-- Delete student records.
-- Search students by name or department.
-- Improve input validation.
